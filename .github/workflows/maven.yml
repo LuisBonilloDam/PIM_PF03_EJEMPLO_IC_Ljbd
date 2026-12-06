@@ -18,7 +18,7 @@ jobs:
   build:
     runs-on: ubuntu-latest    
     steps:
-    # 1. Clonar repo
+    # 1. Clonar repo.
     - uses: actions/checkout@v4   
     # 2. Configurar JDK
     - name: Set up JDK 17
